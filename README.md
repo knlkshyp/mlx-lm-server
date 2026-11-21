@@ -20,7 +20,7 @@ HF_HUB_OFFLINE=1 /opt/homebrew/bin/mlx_lm.server --model . --port PORT_NUMBER
 
 **Note:** 
 - HF_HUB_OFFLINE=1 is a flag to disable Huggingface repo lookup the specified local model is not found locally. 
-- /opt/homebrew/bin/mlx_lm.server is the directory where mlx lm server is installed in the system.
+- /opt/homebrew/bin/mlx_lm.server is the directory where mlx lm server is installed in the system (if installed using [Homebrew](https://github.com/homebrew/brew)).
 - --model . tells to look for the model in the local model directory.
 
 
