@@ -1,4 +1,4 @@
-# mlx-lm-server-local-model
+# mlx-lm-server
 
 MLX LM is a Python package for running and fine-tuning large language models on Apple silicon with MLX. Refer [MLX LM](https://github.com/ml-explore/mlx-lm) for installation and other details.
 
