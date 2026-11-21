@@ -16,4 +16,4 @@ HF_HUB_OFFLINE=1 /opt/homebrew/bin/mlx_lm.server --model . --port PORT_NUMBER
 ```
 3. Update LOCAL_MODEL_PATH & PORT_NUMBER variables.
 
-Refer [MLX LM SERVER](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) for more server related details.
+Refer [MLX LM Server](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) for more server related details.
